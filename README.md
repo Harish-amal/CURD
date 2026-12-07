@@ -243,6 +243,7 @@ python manage.py migrate
 python manage.py runserver
 ## OUTPUT
 
+<img width="966" height="685" alt="image" src="https://github.com/user-attachments/assets/c13f9cae-cdf2-442e-80ce-dc0107628b98" />
 
 
 ## RESULT
